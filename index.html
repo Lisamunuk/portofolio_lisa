@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Lisa | Web Developer</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND -->
+    <div class="bg-animation"></div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Lisa<span>.</span></div>
+
+        <div class="menu" id="menu">
+            <a href="#about">About</a>
+            <a href="#skill">Skill</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Kontak</a>
+        </div>
+
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
+            <img src="profile.jpeg" class="profile" alt="Foto Lisa">
+            <h1>Lisa Zaira Aprianty</h1>
+            <p class="subtitle">Web Developer Pemula ✨</p>
+
+            <a href="cv aca.pdf" class="btn-main" download>
+                <i class="fa-solid fa-download"></i> Download CV
+            </a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="card glass">
+            <h2>About Me</h2>
+            <p>Halo! Perkenalkan, saya <b>Lisa Zaira Aprianty</b>, pelajar dari <b>SMKN 1 Ciomas</b> jurusan <b>PPLG</b>.</p>
+            <p>Saya memiliki ketertarikan dalam membuat website yang modern, menarik, dan nyaman digunakan.</p>
+            <p class="quote"><i>"Terus belajar, berkembang, dan memberikan hasil terbaik."</i></p>
+        </div>
+    </section>
+
+    <!-- SKILL (FIX UTAMA DI SINI) -->
+    <section id="skill">
+        <h2 class="title">My Skills</h2>
+
+        <div class="card glass">
+
+            <div class="skill html">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-html5"></i> HTML</span>
+                    <span class="percent" data-percent="80">80%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" data-width="80%"></div>
+                </div>
+            </div>
+
+            <div class="skill css">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                    <span class="percent" data-percent="80">80%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" data-width="80%"></div>
+                </div>
+            </div>
+
+            <div class="skill js">
+                <div class="skill-info">
+                    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <span class="percent" data-percent="75">75%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" data-width="75%"></div>
+                </div>
+            </div>
+
+            <div class="skill mysql">
+                <div class="skill-info">
+                    <span><i class="fa-solid fa-database"></i> MySQL</span>
+                    <span class="percent" data-percent="70">70%</span>
+                </div>
+                <div class="progress">
+                    <div class="progress-bar" data-width="70%"></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section id="project">
+        <h2 class="title">My Project</h2>
+
+        <div class="project-buttons">
+            <a href="#" class="img-btn glass">
+                <img src="project skanic.jpeg" alt="Demo">
+                <div class="overlay">
+                    <h3>Live Demo</h3>
+                    <p>Lihat tampilan website</p>
+                </div>
+            </a>
+
+            <a href="#" class="img-btn glass">
+                <img src="projek 2.jpeg" alt="Code">
+                <div class="overlay">
+                    <h3>Source Code</h3>
+                    <p>Lihat di GitHub</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="card glass center">
+            <h2>Let's Connect</h2>
+
+            <div class="socials">
+                <a href="mailto:lisazaira3@gmail.com" class="social">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+
+                <a href="https://instagram.com/earaazi" target="_blank" class="social">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+
+                <a href="https://github.com/Lisamunuk" target="_blank" class="social">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Lisa Zaira • Built with Passion</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
